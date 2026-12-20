@@ -2,8 +2,6 @@
 
 A small loan EMI calculator built with React and TypeScript.
 
-**Live demo:** https://zia1012.github.io/EMI-calculator/
-
 ## Features
 
 - Inputs for loan amount (₹), annual interest rate (%) and tenure (months), each with a synced slider
